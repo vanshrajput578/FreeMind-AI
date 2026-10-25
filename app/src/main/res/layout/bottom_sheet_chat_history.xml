@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/space" android:padding="16dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="CONVERSATION HISTORY" android:textColor="@color/cyan" android:textSize="18sp" android:padding="8dp"/>
+<androidx.recyclerview.widget.RecyclerView android:id="@+id/messagesList" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+<TextView android:id="@+id/emptyText" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="No saved transcripts yet." android:textColor="@color/muted" android:gravity="center" android:padding="24dp"/>
+<com.google.android.material.button.MaterialButton android:id="@+id/clearButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="CLEAR HISTORY"/>
+</LinearLayout>

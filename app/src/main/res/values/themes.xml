@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Jarvis" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cyan</item><item name="colorPrimaryVariant">@color/cyan</item>
+        <item name="colorSecondary">@color/mint</item><item name="android:fontFamily">monospace</item>
+        <item name="android:windowLightStatusBar">false</item><item name="android:statusBarColor">@color/space</item>
+        <item name="android:navigationBarColor">@color/space</item><item name="android:windowBackground">@color/space</item>
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}canvas{width:100%;height:100%;display:block}
+</style></head><body><canvas id="c"></canvas><script>
+const c=document.getElementById('c'),x=c.getContext('2d');let state='IDLE',level=0,t=0;
+function setOrbState(s){state=['IDLE','CONNECTING','LISTENING','THINKING','SPEAKING','RECONNECTING','ERROR'].includes(s)?s:'IDLE';if(!['LISTENING','SPEAKING'].includes(state))level=0}
+function setAudioLevel(v){level=Number.isFinite(Number(v))?Math.max(0,Math.min(1,Number(v))):0}
+function draw(){let w=c.width=c.clientWidth*devicePixelRatio,h=c.height=c.clientHeight*devicePixelRatio;x.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);w=c.clientWidth;h=c.clientHeight;x.clearRect(0,0,w,h);let r=Math.min(w,h)*(.27+level*.04),cx=w/2,cy=h/2;let col=state==='THINKING'?'#9d4edd':state==='ERROR'?'#ff476f':state==='LISTENING'?'#00f5d4':'#00e5ff';t+=.018;
+for(let i=3;i>=0;i--){x.beginPath();x.arc(cx,cy,r*(1+i*.18)+Math.sin(t+i)*2,0,Math.PI*2);x.strokeStyle=col+(i===0?'cc':'35');x.lineWidth=i===0?2:1;x.stroke()}
+let g=x.createRadialGradient(cx-r*.3,cy-r*.35,r*.05,cx,cy,r);g.addColorStop(0,'#b8ffff');g.addColorStop(.25,col);g.addColorStop(1,'#071b2b');x.fillStyle=g;x.beginPath();x.arc(cx,cy,r*(1+Math.sin(t)*.018+level*.09),0,Math.PI*2);x.fill();
+for(let i=0;i<54;i++){let a=i*Math.PI*2/54+t*(state==='THINKING'?1.7:.35),rr=r*1.28;x.fillStyle=col+'aa';x.beginPath();x.arc(cx+Math.cos(a)*rr,cy+Math.sin(a)*rr,1.2,0,7);x.fill()}
+requestAnimationFrame(draw)}draw();window.setOrbState=setOrbState;window.setAudioLevel=setAudioLevel;
+</script></body></html>
