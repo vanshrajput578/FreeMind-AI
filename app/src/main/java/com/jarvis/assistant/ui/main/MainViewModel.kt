@@ -11,7 +11,8 @@ import com.jarvis.assistant.data.repository.ChatRepository
 import com.jarvis.assistant.network.GeminiLiveWebSocket
 import kotlinx.coroutines.*
 import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.asStateFlow\nimport kotlinx.coroutines.selects.select
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.selects.select
 import java.util.concurrent.atomic.AtomicBoolean
 
 class MainViewModel(app: Application) : AndroidViewModel(app) {
