@@ -1,81 +1,148 @@
-# JARVIS Assistant
+<div align="center">
 
-A Kotlin/XML Android voice-assistant project using the Gemini Live API over a TLS WebSocket. The app is explicitly conversational: it does not automate Android controls, place calls, send messages, or run background microphone monitoring.
+# 🧠 FreeMind AI
 
-## Current implementation status
+### Your phone, controlled by your voice.
 
-This archive contains a source project and an initial implementation of the main screen, settings, local HTML orb, encrypted preferences, microphone capture, PCM playback, WebSocket message handling, and transcript history.
+**FreeMind AI** is a Tony Stark-style Android assistant by **Vansh Thakur**.
+Talk to it in Hindi, English or Hinglish — it doesn't just answer, it **does the task**:
+opens apps, sends WhatsApp messages, plays YouTube, reads your screen, and automates
+multi-step phone workflows through Gemini Live + Accessibility.
 
-**Important: this archive has not been compiled.** This environment has no installed Gradle, Android SDK, Gradle wrapper JAR, or working DNS/network access to retrieve them. A successful Android build and live Gemini session therefore cannot be claimed. Some integration details—especially device-specific audio timing, model/account access, interruption edge cases, and end-to-end session recovery—still require build and device validation. Treat this as an implementation baseline, not a production-certified release.
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Developer](https://img.shields.io/badge/developer-Vansh%20Thakur-orange.svg)
+![Platform](https://img.shields.io/badge/platform-Android%208.0%2B-green.svg)
+![Kotlin](https://img.shields.io/badge/language-Kotlin-purple.svg)
+![Version](https://img.shields.io/badge/version-1.8.7-red.svg)
 
-## Requirements
+</div>
 
-- JDK 17
-- Android Studio with Android SDK Platform 34 and build tools
-- Android device running Android 8.0/API 26 or later
-- Internet access
-- Gemini API account, API key, and access to a supported Live API model
-- Microphone permission for voice conversations
+---
 
-The current official Google model catalog lists `gemini-3.8-live` as the default Live API model. The project uses the raw WebSocket model resource `models/gemini-3.8-live`; API access can still depend on account, region, quota, and current Google terms. Official references:
-- https://ai.google.dev/gemini-api/docs/live-api
-- https://ai.google.dev/gemini-api/docs/live-api/get-started-websocket
-- https://ai.google.dev/api/live
-- https://ai.google.dev/gemini-api/docs/models
+## 📥 Download APK
 
-## Configure API key
+| Build | Link |
+|---|---|
+| Latest debug APK (CI artifact) | [GitHub Actions → Android Build](https://github.com/vanshrajput578/JarvisAssistant/actions) |
+| Source code | [github.com/vanshrajput578/JarvisAssistant](https://github.com/vanshrajput578/JarvisAssistant) |
 
-1. Open the app and tap **SETTINGS**.
-2. Paste your Gemini API key and choose the model, voice, personality, language, and optional name.
-3. Tap **SAVE SETTINGS**.
-4. Return Home and grant microphone permission when asked.
-5. Tap **POWER ON** to start; tap **POWER OFF** to stop.
+> Release builds are signed with the developer's own keystore. Debug APKs from CI
+> install directly for testing.
 
-The key is stored using AndroidX EncryptedSharedPreferences backed by Android Keystore. This protects data at rest, but it does not make a client-side API key impossible to extract from a determined attacker. For public distribution, use a backend that issues short-lived credentials where supported. Never commit a real key to source control. If compromised, revoke it in the Google AI Studio/API credentials console and create a replacement.
+## ✨ Features
 
-## Build
+| Area | What FreeMind does |
+|---|---|
+| 🎙️ Live voice | Real-time Gemini Live conversation, natural interruption, Hindi/English/Hinglish + Indian languages |
+| 🗣️ Hotword | Offline "Hey FreeMind" wake word (Vosk on-device), hands-free mode |
+| 📱 Phone control | Open any app, tap, scroll, type, back/home/recents via Accessibility |
+| 👁️ Screen vision | Screen capture + UI grounding — "screen par kya hai?" answered from what's actually visible |
+| 💬 WhatsApp | Find contact, open chat, type and send messages by voice |
+| ▶️ YouTube | Search, play, control playback by voice |
+| 📞 Calls & contacts | Call by name, contact resolution |
+| 🧠 Memory | Room database long-term memory — remembers what you tell it |
+| 🎭 Personas | Multiple personalities and voices (FreeMind Prime, Professional, Friendly…) |
+| 🫧 Overlay | Floating orb/avatar over other apps, task-progress overlay |
+| 🔐 Privacy Shield | On-device privacy controls, encrypted API-key storage |
+| 🌐 Built-in browser | In-app Chrome engine for web tasks |
+| 📍 Context | Location, weather, battery and device status awareness |
 
-From the extracted project root in Android Studio, allow Gradle to sync, install SDK Platform 34 and the matching build tools, then run:
+## 📸 Screenshots
 
-```bash
-./gradlew --version
-./gradlew clean
-./gradlew test
-./gradlew assembleDebug
+> Screenshots will be added from a real device. The UI ships with a premium
+> light theme, animated orb states (idle / listening / thinking / speaking),
+> chat history, persona picker, permission hub and privacy shield screens.
+
+## 🚀 Setup Guide
+
+1. **Install** the APK. On Android 13+, if Accessibility is greyed out:
+   `Settings → Apps → FreeMind AI → ⋮ → Allow restricted settings`.
+2. **Get a free Gemini API key** at [aistudio.google.com/apikey](https://aistudio.google.com/apikey).
+3. Open **FreeMind AI → Settings → API Connection**, paste your key and save.
+   The key is stored encrypted on your device only — never in the cloud, never in code.
+4. Open the **Permission hub** and enable what you want FreeMind to control:
+   microphone, contacts, phone, overlay, notifications, and **Accessibility**
+   (this is the phone-control core).
+5. Set battery usage to **Unrestricted** (important on Realme/Oppo/Xiaomi)
+   so the hotword service and overlay are not killed.
+6. Say **"Hey FreeMind"** or tap the orb and speak:
+   *"WhatsApp kholo"*, *"Mummy ko call karo"*, *"YouTube par lo-fi songs chalao"*,
+   *"Screen par kya hai?"*
+
+## 🔑 Permissions — why each is needed
+
+| Permission | Why |
+|---|---|
+| Microphone | Voice conversation + hotword |
+| Accessibility | Tap/scroll/type/read screen for automation |
+| Display over apps | Floating orb + task progress |
+| Contacts / Phone | Call and message people by name |
+| Notifications | Foreground service status |
+| Camera | Vision features |
+| Location | Weather and context answers |
+| Battery unrestricted | Keep hotword/overlay alive |
+
+## 🏗️ Architecture
+
+```
+app/src/main/java/com/vansh/freemind/
+├── audio/        Mic capture, playback, Vosk hotword, owner voice
+├── automation/   Accessibility service, agent task engine, WhatsApp/YouTube/phone control
+├── background/   Foreground conversation service
+├── data/         Room memory, encrypted preferences, models
+├── network/      Gemini Live WebSocket
+├── security/     Developer identity, app integrity checks
+├── ui/           Home orb, chat, settings, personas, privacy shield, overlays
+├── util/         Prompt generation, app launcher, themes
+└── vision/       Screen capture, UI grounding, visual task orchestration
 ```
 
-The debug APK, if the build succeeds, is expected at `app/build/outputs/apk/debug/app-debug.apk`.
+- **Language:** Kotlin · **UI:** XML + ViewBinding · **Min SDK:** 26 · **Target SDK:** 34
+- **AI:** Google Gemini Live API (function/tool calling, executed on-device)
+- **Hotword:** Vosk offline speech recognition · **Memory:** Room
 
-This delivered archive currently does **not** include `gradle-wrapper.jar`: the build environment could not resolve `raw.githubusercontent.com` or `services.gradle.org` to obtain the genuine wrapper files, and no Gradle installation was present to generate them. Do not replace it with a fabricated JAR. Open the project in Android Studio or generate the wrapper using a compatible Gradle installation before running the commands above.
+## 🛠️ Build from source
 
-## Architecture
+Requirements: JDK 17, Android SDK Platform 34.
 
-- `MainActivity`: ViewBinding UI, permission flow, local orb, navigation and state rendering.
-- `MainViewModel`: session coordination and centralized UI state.
-- `AudioRecorder`: 16 kHz mono PCM16 microphone capture, mute gate, RMS and optional Android echo/noise-suppression effects.
-- `AudioPlayer`: 24 kHz mono PCM16 streaming playback with bounded queue and flush generation.
-- `GeminiLiveWebSocket`: TLS WebSocket, setup handshake, realtime PCM input, transcript/audio parsing, and server error events.
-- `AppPreferences`: encrypted settings and API-key persistence.
-- `ChatRepository`: local transcript persistence.
-- `assets/orb/index.html`: self-contained Canvas orb, no remote resources.
+```bash
+git clone https://github.com/vanshrajput578/JarvisAssistant.git
+cd JarvisAssistant
+./gradlew assembleDebug        # debug APK
+./gradlew testDebugUnitTest    # unit tests
+./gradlew lintDebug            # lint
+```
 
-## Troubleshooting
+GitHub Actions builds the debug APK on every push to `main` and uploads it as a
+downloadable artifact. Release signing uses your own keystore via environment
+variables (`FREEMIND_RELEASE_STORE_FILE`, `FREEMIND_RELEASE_STORE_PASSWORD`,
+`FREEMIND_RELEASE_KEY_ALIAS`, `FREEMIND_RELEASE_KEY_PASSWORD`,
+`FREEMIND_RELEASE_CERT_SHA256`) — see `scripts/build-release.ps1`.
 
-- **Invalid API key / 401 / 403:** replace the key and verify model access.
-- **Model unavailable:** check the current model catalog and API account availability; the app does not silently switch models.
-- **Network failure:** check internet connectivity and whether a firewall blocks secure WebSockets.
-- **Microphone denied:** enable microphone permission in Android Settings and retry.
-- **No audio output:** verify device volume/output route and test on a physical device; Android audio effects are device-dependent.
-- **Quota/rate limits:** check usage and billing in the API account; avoid rapid repeated retries.
-- **Build failure:** use JDK 17 and a compatible Android Gradle Plugin/Gradle pair; install SDK Platform 34.
-- **Interrupted session:** stop and restart the session. Robust session resumption and seamless reconnect behavior are not yet validated.
-- **Credential storage fails:** re-enter the key. Keystore invalidation can require replacing stored credentials.
+## ⚠️ Honest limits
 
-## Test and verification status
+- Wi-Fi / mobile data / airplane mode cannot be toggled directly by Android apps;
+  FreeMind opens the right panel for you.
+- Banking apps, password fields and the lock screen are protected by Android
+  (`FLAG_SECURE`) — FreeMind cannot read or tap them, by design.
+- WhatsApp has no public send API; automation works through the app UI.
+- Live voice needs internet + a Gemini API key with Live model access.
+- This is a sideloaded APK. A Play Store release would face Accessibility policy review.
 
-- Unit tests are included for PCM RMS and chunk size, but were not executed here.
-- Android instrumentation smoke test is included but was not executed.
-- `assembleDebug`, Android lint, and device tests were not run because Gradle/Android SDK tooling was absent and network access could not retrieve the wrapper.
-- Gemini WebSocket/audio integration was not tested with a real credential.
-- No physical Android phone test was performed.
-- ZIP integrity is checked separately from Android compilation; a valid ZIP is not evidence of a successful APK build.
+## 🔒 Privacy
+
+Voice streams to Google Gemini only during a session you start. Your API key,
+memories and chat history stay on your device (encrypted preferences + Room).
+No analytics, no tracking, no data sale.
+
+## 📄 License
+
+MIT License — Copyright © 2026 **Vansh Thakur**. See [LICENSE](LICENSE).
+
+---
+
+<div align="center">
+
+**FreeMind AI** · Designed & developed by **Vansh Thakur**
+
+</div>
