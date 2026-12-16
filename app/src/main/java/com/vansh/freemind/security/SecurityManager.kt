@@ -11,13 +11,12 @@ import kotlin.system.exitProcess
  * FreeMind AI ASSISTANT — SECURITY MODULE
  * Developer       : Vansh Thakur
  * Copyright © 2026 Vansh Thakur. MIT License.
- * GitHub          : https://github.com/vanshrajput578/JarvisAssistant
  */
 object SecurityManager {
 
     const val DEVELOPER_NAME    = "Vansh Thakur"
     const val COPYRIGHT_NOTICE  = "Copyright © 2026 Vansh Thakur. MIT License."
-    const val GITHUB_REPO       = "https://github.com/vanshrajput578/JarvisAssistant"
+    const val GITHUB_REPO       = DeveloperInfo.GITHUB_URL
     const val LICENSE_NAME      = "MIT License"
 
     private const val EXPECTED_PACKAGE = "com.vansh.freemind"

@@ -20,6 +20,7 @@ import com.vansh.freemind.databinding.FragmentSettingsBinding
 import com.vansh.freemind.ui.memory.MemoryActivity
 import com.vansh.freemind.ui.permission.PermissionActivity
 import com.vansh.freemind.ui.voice.VoiceEnrollmentActivity
+import com.vansh.freemind.security.DeveloperInfo
 
 class SettingsFragment : Fragment() {
 
@@ -192,19 +193,19 @@ class SettingsFragment : Fragment() {
 
         // Social Media Community Buttons
         binding.btnSocialTelegram.setOnClickListener {
-            openUrl("https://t.me/+sYana61LvHdmZmE1")
+            openUrl(DeveloperInfo.TELEGRAM_URL)
         }
 
         binding.btnSocialInstagram.setOnClickListener {
-            openUrl("https://github.com/vanshrajput578/JarvisAssistant")
+            openUrl(DeveloperInfo.INSTAGRAM_URL)
         }
 
         binding.btnSocialYoutube.setOnClickListener {
-            openUrl("https://github.com/vanshrajput578/JarvisAssistant")
+            openUrl(DeveloperInfo.YOUTUBE_URL)
         }
 
         binding.tvFooterCredit.setOnClickListener {
-            openUrl("https://t.me/+sYana61LvHdmZmE1")
+            openUrl(DeveloperInfo.GITHUB_URL)
         }
     }
 

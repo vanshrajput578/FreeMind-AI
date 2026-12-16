@@ -6,6 +6,7 @@ import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import com.vansh.freemind.databinding.ActivityPrivacyShieldBinding
 import com.vansh.freemind.util.ThemeManager
+import com.vansh.freemind.security.DeveloperInfo
 
 class PrivacyShieldActivity : AppCompatActivity() {
 
@@ -23,19 +24,19 @@ class PrivacyShieldActivity : AppCompatActivity() {
         }
 
         binding.btnJoinOfficialTelegram.setOnClickListener {
-            openUrl("https://t.me/+sYana61LvHdmZmE1")
+            openUrl(DeveloperInfo.TELEGRAM_URL)
         }
 
         binding.btnJoinTelegram.setOnClickListener {
-            openUrl("https://t.me/+DmyO7NFUia01YTVl")
+            openUrl(DeveloperInfo.TELEGRAM_URL)
         }
 
         binding.btnJoinInstagram.setOnClickListener {
-            openUrl("https://github.com/vanshrajput578/JarvisAssistant")
+            openUrl(DeveloperInfo.INSTAGRAM_URL)
         }
 
         binding.btnJoinYoutube.setOnClickListener {
-            openUrl("https://github.com/vanshrajput578/JarvisAssistant")
+            openUrl(DeveloperInfo.YOUTUBE_URL)
         }
     }
 

@@ -12,6 +12,7 @@ import com.vansh.freemind.databinding.ActivityHandsFreeBinding
 import com.vansh.freemind.ui.permission.PermissionActivity
 import com.vansh.freemind.util.PermissionHelper
 import com.vansh.freemind.util.ThemeManager
+import com.vansh.freemind.security.DeveloperInfo
 
 class HandsFreeActivity : AppCompatActivity() {
 
@@ -54,19 +55,19 @@ class HandsFreeActivity : AppCompatActivity() {
         }
 
         binding.btnHandsFreeOfficialTelegram.setOnClickListener {
-            openUrl("https://t.me/+sYana61LvHdmZmE1")
+            openUrl(DeveloperInfo.TELEGRAM_URL)
         }
 
         binding.btnHandsFreeDiscussion.setOnClickListener {
-            openUrl("https://t.me/+DmyO7NFUia01YTVl")
+            openUrl(DeveloperInfo.TELEGRAM_URL)
         }
 
         binding.btnHandsFreeInstagram.setOnClickListener {
-            openUrl("https://github.com/vanshrajput578/JarvisAssistant")
+            openUrl(DeveloperInfo.INSTAGRAM_URL)
         }
 
         binding.tvFooterHandsFree.setOnClickListener {
-            openUrl("https://t.me/+sYana61LvHdmZmE1")
+            openUrl(DeveloperInfo.GITHUB_URL)
         }
     }
 
