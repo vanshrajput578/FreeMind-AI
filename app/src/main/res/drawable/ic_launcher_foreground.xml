@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FreeMind AI launcher foreground: glowing orb with mind-wave, adaptive-icon safe zone (center 66dp of 108dp). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer glow ring -->
+    <path
+        android:pathData="M54,22a32,32 0,1 0,0.01 0Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#335B8CFF"
+        android:fillColor="#00000000" />
+    <!-- Orb body -->
+    <path
+        android:pathData="M54,28a26,26 0,1 0,0.01 0Z"
+        android:fillColor="#12224D" />
+    <path
+        android:pathData="M54,28a26,26 0,1 0,0.01 0Z"
+        android:strokeWidth="3"
+        android:strokeColor="#5B8CFF"
+        android:fillColor="#00000000" />
+    <!-- Inner core -->
+    <path
+        android:pathData="M54,40a14,14 0,1 0,0.01 0Z"
+        android:fillColor="#1D3A7A" />
+    <!-- Mind wave across the orb -->
+    <path
+        android:pathData="M34,54 L44,54 L49,43 L55,65 L60,54 L74,54"
+        android:strokeWidth="4"
+        android:strokeColor="#22D3EE"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <!-- Spark node -->
+    <path
+        android:pathData="M54,33a3.5,3.5 0,1 0,0.01 0Z"
+        android:fillColor="#A5F3FC" />
+</vector>
