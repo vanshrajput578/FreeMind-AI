@@ -23,8 +23,8 @@ multi-step phone workflows through Gemini Live + Accessibility.
 
 | Build | Link |
 |---|---|
-| Latest debug APK (CI artifact) | [GitHub Actions → Android Build](https://github.com/vanshrajput578/JarvisAssistant/actions) |
-| Source code | [github.com/vanshrajput578/JarvisAssistant](https://github.com/vanshrajput578/JarvisAssistant) |
+| Latest debug APK (CI artifact) | [GitHub Actions → Android Build](https://github.com/vanshrajput578/FreeMind-AI/actions) |
+| Source code | [github.com/vanshrajput578/FreeMind-AI](https://github.com/vanshrajput578/FreeMind-AI) |
 
 > Release builds are signed with the developer's own keystore. Debug APKs from CI
 > install directly for testing.
@@ -106,8 +106,8 @@ app/src/main/java/com/vansh/freemind/
 Requirements: JDK 17, Android SDK Platform 34.
 
 ```bash
-git clone https://github.com/vanshrajput578/JarvisAssistant.git
-cd JarvisAssistant
+git clone https://github.com/vanshrajput578/FreeMind-AI.git
+cd FreeMind-AI
 ./gradlew assembleDebug        # debug APK
 ./gradlew testDebugUnitTest    # unit tests
 ./gradlew lintDebug            # lint
