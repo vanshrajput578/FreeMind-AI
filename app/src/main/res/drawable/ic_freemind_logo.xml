@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FreeMind AI wordmark: orb mark + geometric lettering. Vector replacement for the
+     former binary logo so the repository builds standalone (text-only push). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="340dp"
+    android:height="80dp"
+    android:viewportWidth="340"
+    android:viewportHeight="80">
+
+    <!-- Orb mark -->
+    <path
+        android:pathData="M40,10a30,30 0,1 0,0.01 0Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#335B8CFF"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M40,16a24,24 0,1 0,0.01 0Z"
+        android:fillColor="#12224D" />
+    <path
+        android:pathData="M40,16a24,24 0,1 0,0.01 0Z"
+        android:strokeWidth="3"
+        android:strokeColor="#5B8CFF"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M40,27a13,13 0,1 0,0.01 0Z"
+        android:fillColor="#1D3A7A" />
+    <path
+        android:pathData="M22,40 L31,40 L36,30 L41,50 L45,40 L58,40"
+        android:strokeWidth="3.5"
+        android:strokeColor="#22D3EE"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M40,20a3.2,3.2 0,1 0,0.01 0Z"
+        android:fillColor="#A5F3FC" />
+
+    <!-- Wordmark: FreeMind (stroke lettering) -->
+    <group
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <!-- F -->
+        <path
+            android:pathData="M92,58 L92,24 L116,24 M92,40 L110,40"
+            android:strokeWidth="6.5"
+            android:strokeColor="#5B8CFF"
+            android:fillColor="#00000000" />
+        <!-- r -->
+        <path
+            android:pathData="M126,58 L126,36 M126,44 Q126,35 137,35"
+            android:strokeWidth="6.5"
+            android:strokeColor="#5B8CFF"
+            android:fillColor="#00000000" />
+        <!-- e -->
+        <path
+            android:pathData="M146,47 L164,47 M164,47 Q164,35 155,35 Q146,35 146,47 Q146,59 155,59 Q162,59 164,54"
+            android:strokeWidth="6.5"
+            android:strokeColor="#5B8CFF"
+            android:fillColor="#00000000" />
+        <!-- e -->
+        <path
+            android:pathData="M174,47 L192,47 M192,47 Q192,35 183,35 Q174,35 174,47 Q174,59 183,59 Q190,59 192,54"
+            android:strokeWidth="6.5"
+            android:strokeColor="#5B8CFF"
+            android:fillColor="#00000000" />
+        <!-- M -->
+        <path
+            android:pathData="M204,58 L204,24 L220,44 L236,24 L236,58"
+            android:strokeWidth="6.5"
+            android:strokeColor="#22D3EE"
+            android:fillColor="#00000000" />
+        <!-- i -->
+        <path
+            android:pathData="M250,58 L250,37"
+            android:strokeWidth="6.5"
+            android:strokeColor="#22D3EE"
+            android:fillColor="#00000000" />
+        <!-- n -->
+        <path
+            android:pathData="M264,58 L264,36 M264,46 Q264,35 275,35 Q286,35 286,46 L286,58"
+            android:strokeWidth="6.5"
+            android:strokeColor="#22D3EE"
+            android:fillColor="#00000000" />
+        <!-- d -->
+        <path
+            android:pathData="M318,58 L318,24 M318,47 Q318,35 307,35 Q296,35 296,47 Q296,59 307,59 Q318,59 318,47"
+            android:strokeWidth="6.5"
+            android:strokeColor="#22D3EE"
+            android:fillColor="#00000000" />
+    </group>
+    <!-- i dot: spark node -->
+    <path
+        android:pathData="M250,26a4,4 0,1 0,0.01 0Z"
+        android:fillColor="#A5F3FC" />
+</vector>
