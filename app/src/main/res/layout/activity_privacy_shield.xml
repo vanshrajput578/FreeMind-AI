@@ -303,7 +303,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="And in fact, it will be open source soon. Join if you want source code, Telegram discussion group, Instagram, YouTube. You will get a notification soon that it is open sourced."
+                    android:text="FreeMind AI is open source. Get the source code and latest releases on GitHub, and follow updates on Instagram."
                     android:textColor="?attr/themeTextPrimary"
                     android:textSize="14sp"
                     android:lineSpacingExtra="4dp"
@@ -333,9 +333,9 @@
                 android:paddingBottom="6dp"
                 android:layout_marginBottom="24dp">
 
-                <!-- Official Telegram Channel -->
+                <!-- GitHub Repository -->
                 <LinearLayout
-                    android:id="@+id/btnJoinOfficialTelegram"
+                    android:id="@+id/btnJoinGithub"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
@@ -348,8 +348,8 @@
                     <ImageView
                         android:layout_width="36dp"
                         android:layout_height="36dp"
-                        android:src="@drawable/ic_social_telegram"
-                        android:contentDescription="Official Telegram" />
+                        android:src="@drawable/ic_social_github"
+                        android:contentDescription="GitHub" />
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -361,7 +361,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Official Telegram Channel"
+                            android:text="GitHub Repository"
                             android:textColor="?attr/themeTextPrimary"
                             android:textSize="15sp"
                             android:textStyle="bold"
@@ -370,7 +370,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Official updates, release notes, and news"
+                            android:text="Source code, updates &amp; documentation"
                             android:textColor="?attr/themeTextMuted"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -388,9 +388,9 @@
                     android:layout_height="1dp"
                     android:background="?attr/themeCardBorder" />
 
-                <!-- Discussion Group Telegram -->
+                <!-- GitHub Releases -->
                 <LinearLayout
-                    android:id="@+id/btnJoinTelegram"
+                    android:id="@+id/btnJoinGithubReleases"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
@@ -403,8 +403,8 @@
                     <ImageView
                         android:layout_width="36dp"
                         android:layout_height="36dp"
-                        android:src="@drawable/ic_social_telegram"
-                        android:contentDescription="Discussion Group" />
+                        android:src="@drawable/ic_social_github"
+                        android:contentDescription="GitHub Releases" />
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -416,7 +416,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Telegram Discussion Group"
+                            android:text="GitHub Releases"
                             android:textColor="?attr/themeTextPrimary"
                             android:textSize="15sp"
                             android:textStyle="bold"
@@ -425,7 +425,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Get source code updates &amp; developer chat"
+                            android:text="Download the latest FreeMind AI APK"
                             android:textColor="?attr/themeTextMuted"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -493,60 +493,6 @@
                         android:contentDescription="Open" />
                 </LinearLayout>
 
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="1dp"
-                    android:background="?attr/themeCardBorder" />
-
-                <!-- YouTube -->
-                <LinearLayout
-                    android:id="@+id/btnJoinYoutube"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal"
-                    android:gravity="center_vertical"
-                    android:paddingVertical="14dp"
-                    android:background="@drawable/bg_freemind_row_item"
-                    android:clickable="true"
-                    android:focusable="true">
-
-                    <ImageView
-                        android:layout_width="36dp"
-                        android:layout_height="36dp"
-                        android:src="@drawable/ic_social_youtube"
-                        android:contentDescription="YouTube" />
-
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:orientation="vertical"
-                        android:layout_marginStart="14dp">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="YouTube Channel"
-                            android:textColor="?attr/themeTextPrimary"
-                            android:textSize="15sp"
-                            android:textStyle="bold"
-                            android:fontFamily="sans-serif-medium" />
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="Watch tutorials, features, &amp; release demos"
-                            android:textColor="?attr/themeTextMuted"
-                            android:textSize="12sp" />
-                    </LinearLayout>
-
-                    <ImageView
-                        android:layout_width="18dp"
-                        android:layout_height="18dp"
-                        android:src="@drawable/ic_arrow_right"
-                        app:tint="?attr/themeTextMuted"
-                        android:contentDescription="Open" />
-                </LinearLayout>
 
             </LinearLayout>
 

@@ -608,9 +608,9 @@
                 android:paddingBottom="6dp"
                 android:layout_marginBottom="24dp">
 
-                <!-- Official Telegram Channel -->
+                <!-- GitHub Repository -->
                 <LinearLayout
-                    android:id="@+id/btnHandsFreeOfficialTelegram"
+                    android:id="@+id/btnHandsFreeGithub"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
@@ -623,9 +623,9 @@
                     <ImageView
                         android:layout_width="36dp"
                         android:layout_height="36dp"
-                        android:src="@drawable/ic_social_telegram"
+                        android:src="@drawable/ic_social_github"
                         app:tint="?attr/themeAccent"
-                        android:contentDescription="Official Telegram" />
+                        android:contentDescription="GitHub" />
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -637,7 +637,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Official Telegram Channel"
+                            android:text="GitHub Repository"
                             android:textColor="?attr/themeTextPrimary"
                             android:textSize="15sp"
                             android:textStyle="bold"
@@ -646,7 +646,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Get announcements &amp; new release updates"
+                            android:text="Source code, updates &amp; documentation"
                             android:textColor="?attr/themeTextMuted"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -664,9 +664,9 @@
                     android:layout_height="1dp"
                     android:background="?attr/themeCardBorder" />
 
-                <!-- Discussion Group Telegram -->
+                <!-- GitHub Releases -->
                 <LinearLayout
-                    android:id="@+id/btnHandsFreeDiscussion"
+                    android:id="@+id/btnHandsFreeGithubReleases"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
@@ -679,9 +679,9 @@
                     <ImageView
                         android:layout_width="36dp"
                         android:layout_height="36dp"
-                        android:src="@drawable/ic_social_telegram"
+                        android:src="@drawable/ic_social_github"
                         app:tint="?attr/themeAccent"
-                        android:contentDescription="Discussion Group" />
+                        android:contentDescription="GitHub Releases" />
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -693,7 +693,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Telegram Discussion Group"
+                            android:text="GitHub Releases"
                             android:textColor="?attr/themeTextPrimary"
                             android:textSize="15sp"
                             android:textStyle="bold"
@@ -702,7 +702,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Source code talk &amp; community discussions"
+                            android:text="Download the latest FreeMind AI APK"
                             android:textColor="?attr/themeTextMuted"
                             android:textSize="12sp" />
                     </LinearLayout>

@@ -23,21 +23,18 @@ class PrivacyShieldActivity : AppCompatActivity() {
             finish()
         }
 
-        binding.btnJoinOfficialTelegram.setOnClickListener {
-            openUrl(DeveloperInfo.TELEGRAM_URL)
+        binding.btnJoinGithub.setOnClickListener {
+            openUrl(DeveloperInfo.GITHUB_URL)
         }
 
-        binding.btnJoinTelegram.setOnClickListener {
-            openUrl(DeveloperInfo.TELEGRAM_URL)
+        binding.btnJoinGithubReleases.setOnClickListener {
+            openUrl(DeveloperInfo.GITHUB_URL + "/releases")
         }
 
         binding.btnJoinInstagram.setOnClickListener {
             openUrl(DeveloperInfo.INSTAGRAM_URL)
         }
 
-        binding.btnJoinYoutube.setOnClickListener {
-            openUrl(DeveloperInfo.YOUTUBE_URL)
-        }
     }
 
     private fun openUrl(url: String) {

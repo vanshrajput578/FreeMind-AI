@@ -1105,14 +1105,14 @@
                 android:layout_marginBottom="16dp">
 
                 <ImageButton
-                    android:id="@+id/btnSocialTelegram"
+                    android:id="@+id/btnSocialGithub"
                     android:layout_width="48dp"
                     android:layout_height="48dp"
                     android:background="@drawable/bg_freemind_icon_square"
-                    android:src="@drawable/ic_social_telegram"
+                    android:src="@drawable/ic_social_github"
                     app:tint="?attr/themeAccent"
                     android:layout_marginEnd="12dp"
-                    android:contentDescription="Telegram" />
+                    android:contentDescription="GitHub" />
 
                 <ImageButton
                     android:id="@+id/btnSocialInstagram"
@@ -1121,17 +1121,8 @@
                     android:background="@drawable/bg_freemind_icon_square"
                     android:src="@drawable/ic_social_instagram"
                     app:tint="?attr/themeAccent"
-                    android:layout_marginEnd="12dp"
                     android:contentDescription="Instagram" />
 
-                <ImageButton
-                    android:id="@+id/btnSocialYoutube"
-                    android:layout_width="48dp"
-                    android:layout_height="48dp"
-                    android:background="@drawable/bg_freemind_icon_square"
-                    android:src="@drawable/ic_social_youtube"
-                    app:tint="?attr/themeAccent"
-                    android:contentDescription="YouTube" />
             </LinearLayout>
 
             <!-- Footer: Executive Signature -->

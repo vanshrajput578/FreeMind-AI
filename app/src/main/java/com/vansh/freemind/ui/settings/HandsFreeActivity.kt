@@ -54,12 +54,12 @@ class HandsFreeActivity : AppCompatActivity() {
             startActivity(Intent(this, ApiConnectionActivity::class.java))
         }
 
-        binding.btnHandsFreeOfficialTelegram.setOnClickListener {
-            openUrl(DeveloperInfo.TELEGRAM_URL)
+        binding.btnHandsFreeGithub.setOnClickListener {
+            openUrl(DeveloperInfo.GITHUB_URL)
         }
 
-        binding.btnHandsFreeDiscussion.setOnClickListener {
-            openUrl(DeveloperInfo.TELEGRAM_URL)
+        binding.btnHandsFreeGithubReleases.setOnClickListener {
+            openUrl(DeveloperInfo.GITHUB_URL + "/releases")
         }
 
         binding.btnHandsFreeInstagram.setOnClickListener {

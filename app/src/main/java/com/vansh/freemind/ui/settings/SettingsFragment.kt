@@ -192,17 +192,14 @@ class SettingsFragment : Fragment() {
         }
 
         // Social Media Community Buttons
-        binding.btnSocialTelegram.setOnClickListener {
-            openUrl(DeveloperInfo.TELEGRAM_URL)
+        binding.btnSocialGithub.setOnClickListener {
+            openUrl(DeveloperInfo.GITHUB_URL)
         }
 
         binding.btnSocialInstagram.setOnClickListener {
             openUrl(DeveloperInfo.INSTAGRAM_URL)
         }
 
-        binding.btnSocialYoutube.setOnClickListener {
-            openUrl(DeveloperInfo.YOUTUBE_URL)
-        }
 
         binding.tvFooterCredit.setOnClickListener {
             openUrl(DeveloperInfo.GITHUB_URL)
