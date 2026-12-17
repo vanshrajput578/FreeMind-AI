@@ -1,3 +1,5 @@
+![FreeMind AI banner](assets/banner.svg)
+
 <div align="center">
 
 # 🧠 FreeMind AI
